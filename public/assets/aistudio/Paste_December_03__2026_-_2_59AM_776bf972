@@ -1,0 +1,2571 @@
+<!-- 단체소개 — 화곡2동성당 청년연합회 -->
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>단체소개 — 화곡2동성당 청년연합회</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'amber-gold': '#D99B26',
+        'kakao-yellow': '#FEE500',
+        'kakao-ink': '#191919',
+        'light-primary': '#002046',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B365D',
+        'light-on-primary-container': '#D6E3FF',
+        'light-secondary': '#7F5700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDA',
+        'light-on-secondary-container': '#432C00',
+        'light-tertiary': '#623F0F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDE',
+        'light-on-tertiary-container': '#472A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#DFD9D1',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3EA',
+        'light-surface-container': '#F3EDE4',
+        'light-surface-container-high': '#EDE7DF',
+        'light-surface-container-highest': '#E8E2D9',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E7',
+        'light-inverse-primary': '#AEC7F7',
+        'dark-primary': '#AEC7F7',
+        'dark-on-primary': '#143057',
+        'dark-primary-container': '#1B365D',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#FDBA45',
+        'dark-on-secondary': '#432C00',
+        'dark-secondary-container': '#C08508',
+        'dark-on-secondary-container': '#2C2A26',
+        'dark-tertiary': '#F1BD81',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#4F2F00',
+        'dark-on-tertiary-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D9',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3933',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#221F1A',
+        'dark-surface-container-high': '#2C2A24',
+        'dark-surface-container-highest': '#37342F',
+        'dark-on-surface': '#E8E2D9',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E8E2D9',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#465F88',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif KR"', 'sans-serif'],
+        'headline': ['"Noto Serif KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Noto+Serif+KR:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="relative min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-light-background" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top App Header (Shell parity with Home.html) -->
+    <header class="sticky top-0 z-20 flex items-center justify-between px-gutter-md pt-3.5 pb-2.5 bg-light-background border-b border-light-outline-variant/30">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-secondary-container border border-amber-gold/30" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 1.75V14.25" stroke="#D99B26" stroke-width="1.8" stroke-linecap="round"></path>
+            <path d="M3.75 5.75H12.25" stroke="#D99B26" stroke-width="1.8" stroke-linecap="round"></path>
+          </svg>
+        </span>
+        <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="title-md" class="font-body text-title-md text-light-primary tracking-tight">화곡2동 청년연합회</span>
+      </div>
+
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="알림 보기" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant/50 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+        <span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-amber-gold" aria-hidden="true"></span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-3 px-gutter-md pt-3 pb-20">
+
+      <!-- Introduction Banner Card -->
+      <section aria-labelledby="intro-banner-heading" class="flex flex-col gap-gutter-sm">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="relative overflow-hidden rounded-xl bg-light-primary text-light-on-primary p-gutter-md flex flex-col gap-gutter-sm shadow-sm">
+          <!-- Subtle decorative arch accent -->
+          <div aria-hidden="true" class="pointer-events-none absolute -right-6 -bottom-10 opacity-15">
+            <svg width="140" height="140" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M25 140V65C25 40.1472 45.1472 20 70 20C94.8528 20 115 40.1472 115 65V140" stroke="#D99B26" stroke-width="1.5"></path>
+              <path d="M70 42V92" stroke="#D99B26" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M52 60H88" stroke="#D99B26" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+
+          <div class="relative z-10 flex items-center">
+            <span id="intro-banner-heading" data-design-text-token="label-sm" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-primary-container text-amber-gold font-body text-label-sm border border-amber-gold/30">
+              <span class="material-symbols-outlined text-body-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">church</span>
+              <span>화곡2동성당 청년연합회 소개</span>
+            </span>
+          </div>
+
+          <p data-design-text-token="headline-md" class="relative z-10 font-headline text-headline-md text-light-on-primary text-pretty break-keep">신앙 안에서 서로의 빛이 되는 화곡2동 청년들의 공동체입니다</p>
+        </article>
+      </section>
+
+      <!-- Affiliated Groups 2-Column x 3-Row Grid -->
+      <section aria-labelledby="groups-grid-heading" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h1 id="groups-grid-heading" data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">소속 분과 · 단체</h1>
+          <span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm tabular-nums">6개 단체</span>
+        </div>
+
+        <div class="grid grid-cols-2 items-stretch gap-gutter-sm">
+          <!-- Group 1: 임원진 -->
+          <a href="#group-council" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full p-3 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 flex flex-col justify-between gap-2 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-light-secondary-container text-light-on-secondary-container" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-lg">diversity_3</span>
+              </span>
+              <span class="material-symbols-outlined text-body-lg text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <h2 data-design-text-token="title-md" class="font-body text-title-md text-light-primary">임원진</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty break-keep">행사 기획 및 공동체 운영</p>
+            </div>
+          </a>
+
+          <!-- Group 2: 전례단 -->
+          <a href="#group-liturgy" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full p-3 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 flex flex-col justify-between gap-2 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-light-secondary-container text-light-on-secondary-container" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-lg">menu_book</span>
+              </span>
+              <span class="material-symbols-outlined text-body-lg text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <h2 data-design-text-token="title-md" class="font-body text-title-md text-light-primary">전례단</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty break-keep">주일 청년미사 전례 기획 및 봉사</p>
+            </div>
+          </a>
+
+          <!-- Group 3: 성가대 -->
+          <a href="#group-choir" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full p-3 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 flex flex-col justify-between gap-2 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-light-secondary-container text-light-on-secondary-container" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-lg">music_note</span>
+              </span>
+              <span class="material-symbols-outlined text-body-lg text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <h2 data-design-text-token="title-md" class="font-body text-title-md text-light-primary">성가대</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty break-keep">미사 성가 및 특송 준비</p>
+            </div>
+          </a>
+
+          <!-- Group 4: 성서모임 -->
+          <a href="#group-bible" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full p-3 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 flex flex-col justify-between gap-2 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-light-secondary-container text-light-on-secondary-container" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-lg">auto_stories</span>
+              </span>
+              <span class="material-symbols-outlined text-body-lg text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <h2 data-design-text-token="title-md" class="font-body text-title-md text-light-primary">성서모임</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty break-keep">말씀 묵상 및 성경 나눔 모임</p>
+            </div>
+          </a>
+
+          <!-- Group 5: 갓앤미 -->
+          <a href="#group-godnme" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full p-3 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 flex flex-col justify-between gap-2 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-light-secondary-container text-light-on-secondary-container" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-lg">volunteer_activism</span>
+              </span>
+              <span class="material-symbols-outlined text-body-lg text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <h2 data-design-text-token="title-md" class="font-body text-title-md text-light-primary">갓앤미</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty break-keep">신앙 나눔 및 친교 공동체</p>
+            </div>
+          </a>
+
+          <!-- Group 6: 교사회 -->
+          <a href="#group-teachers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full p-3 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 flex flex-col justify-between gap-2 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-light-secondary-container text-light-on-secondary-container" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-lg">school</span>
+              </span>
+              <span class="material-symbols-outlined text-body-lg text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <h2 data-design-text-token="title-md" class="font-body text-title-md text-light-primary">교사회</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty break-keep">주일학교 어린이·청소년 교리교육</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Fixed Bottom Tab Bar (Shell parity with Home.html, active: 단체소개) -->
+    <nav aria-label="주 메뉴" class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant/50 px-gutter-sm pt-1.5 pb-3">
+      <ul class="grid grid-cols-5 items-center">
+        <li>
+          <a href="#home" class="flex flex-col items-center justify-center gap-1 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">홈</span>
+          </a>
+        </li>
+        <li>
+          <a href="#schedule" class="flex flex-col items-center justify-center gap-1 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">일정</span>
+          </a>
+        </li>
+        <li>
+          <a href="#groups" aria-current="page" class="flex flex-col items-center justify-center gap-1 py-1 text-light-primary">
+            <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">groups</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">단체소개</span>
+          </a>
+        </li>
+        <li>
+          <a href="#vote" class="flex flex-col items-center justify-center gap-1 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">how_to_vote</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">투표</span>
+          </a>
+        </li>
+        <li>
+          <a href="#profile" class="flex flex-col items-center justify-center gap-1 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">내정보</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+  </div>
+
+
+</body></html>
+
+<!-- 투표 — 화곡2동성당 청년연합회 -->
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>투표 — 화곡2동성당 청년연합회</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'amber-gold': '#D99B26',
+        'kakao-yellow': '#FEE500',
+        'kakao-ink': '#191919',
+        'light-primary': '#002046',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B365D',
+        'light-on-primary-container': '#D6E3FF',
+        'light-secondary': '#7F5700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDA',
+        'light-on-secondary-container': '#432C00',
+        'light-tertiary': '#623F0F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDE',
+        'light-on-tertiary-container': '#472A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#DFD9D1',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3EA',
+        'light-surface-container': '#F3EDE4',
+        'light-surface-container-high': '#EDE7DF',
+        'light-surface-container-highest': '#E8E2D9',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E7',
+        'light-inverse-primary': '#AEC7F7',
+        'dark-primary': '#AEC7F7',
+        'dark-on-primary': '#143057',
+        'dark-primary-container': '#1B365D',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#FDBA45',
+        'dark-on-secondary': '#432C00',
+        'dark-secondary-container': '#C08508',
+        'dark-on-secondary-container': '#2C2A26',
+        'dark-tertiary': '#F1BD81',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#4F2F00',
+        'dark-on-tertiary-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D9',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3933',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#221F1A',
+        'dark-surface-container-high': '#2C2A24',
+        'dark-surface-container-highest': '#37342F',
+        'dark-on-surface': '#E8E2D9',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E8E2D9',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#465F88',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif KR"', 'sans-serif'],
+        'headline': ['"Noto Serif KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Noto+Serif+KR:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="relative min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-light-background" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top App Header (Shell parity with Home.html) -->
+    <header class="sticky top-0 z-20 flex items-center justify-between px-gutter-md pt-3.5 pb-2.5 bg-light-background border-b border-light-outline-variant/30">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-secondary-container border border-amber-gold/30" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 1.75V14.25" stroke="#D99B26" stroke-width="1.8" stroke-linecap="round"></path>
+            <path d="M3.75 5.75H12.25" stroke="#D99B26" stroke-width="1.8" stroke-linecap="round"></path>
+          </svg>
+        </span>
+        <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="title-md" class="font-body text-title-md text-light-primary tracking-tight">화곡2동 청년연합회</span>
+      </div>
+
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="알림 보기" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant/50 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+        <span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-amber-gold" aria-hidden="true"></span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-gutter-md px-gutter-md pt-4 pb-32">
+
+      <!-- Active Poll Section -->
+      <section aria-labelledby="active-poll-heading" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h1 id="active-poll-heading" data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">진행 중인 투표</h1>
+        </div>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/40 p-gutter-md flex flex-col gap-gutter-sm shadow-sm">
+          <!-- Poll Status & Participants -->
+          <header class="flex flex-col gap-1.5">
+            <div class="flex items-center gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm tabular-nums">마감 D-3</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">24명 참여 중</span>
+            </div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary text-balance break-keep">2026 겨울 청년 피정 날짜 투표</h2>
+          </header>
+
+          <!-- Poll Options with Progress Bars -->
+          <div class="flex flex-col gap-2" role="radiogroup" aria-label="피정 날짜 선택">
+            <!-- Option 1 (Selected) -->
+            <button type="button" role="radio" aria-checked="true" class="w-full text-left px-3.5 py-2.5 rounded-lg bg-light-surface-container-low border border-light-primary flex flex-col gap-1.5 transition-colors duration-state-change ease-state-change">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs min-w-0">
+                  <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-primary tabular-nums">1월 16일(토) ~ 17일(일)</span>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0">54%</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-light-surface-container-highest overflow-hidden">
+                <div class="h-full rounded-full bg-amber-gold" style="width: 54%;"></div>
+              </div>
+            </button>
+
+            <!-- Option 2 -->
+            <button type="button" role="radio" aria-checked="false" class="w-full text-left px-3.5 py-2.5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex flex-col gap-1.5 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs min-w-0">
+                  <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">radio_button_unchecked</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums">1월 23일(토) ~ 24일(일)</span>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0">33%</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-light-surface-container overflow-hidden">
+                <div class="h-full rounded-full bg-light-primary" style="width: 33%;"></div>
+              </div>
+            </button>
+
+            <!-- Option 3 -->
+            <button type="button" role="radio" aria-checked="false" class="w-full text-left px-3.5 py-2.5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 flex flex-col gap-1.5 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs min-w-0">
+                  <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">radio_button_unchecked</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums">1월 30일(토) ~ 31일(일)</span>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0">13%</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-light-surface-container overflow-hidden">
+                <div class="h-full rounded-full bg-light-primary" style="width: 13%;"></div>
+              </div>
+            </button>
+          </div>
+
+          <!-- Primary Vote Action Button -->
+          <footer class="pt-1">
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-lg bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">투표하기</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Closed Polls Section -->
+      <section aria-labelledby="closed-poll-heading" class="flex flex-col gap-gutter-sm">
+        <h2 id="closed-poll-heading" data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">종료된 투표</h2>
+
+        <a href="#closed-poll-1" data-component-id="card-closed-poll" data-component-type="card" data-component-variant="interactive" class="p-3.5 rounded-lg bg-light-surface-container-low border border-light-outline-variant/40 flex items-center justify-between gap-gutter-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+          <div class="flex flex-col gap-1 min-w-0">
+            <div class="flex items-center gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="inline-flex items-center px-2 py-0.5 rounded-full bg-light-surface-container-highest text-light-on-surface-variant font-body text-label-sm">종료</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">31명 참여</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-primary text-pretty">성탄 행사 회식 메뉴 선정 (완료)</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">최다 득표: 파스타 · 화덕피자</p>
+          </div>
+          <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+        </a>
+
+        <a href="#closed-poll-2" data-component-id="card-closed-poll" data-component-type="card" data-component-variant="interactive" class="p-3.5 rounded-lg bg-light-surface-container-low border border-light-outline-variant/40 flex items-center justify-between gap-gutter-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+          <div class="flex flex-col gap-1 min-w-0">
+            <div class="flex items-center gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="inline-flex items-center px-2 py-0.5 rounded-full bg-light-surface-container-highest text-light-on-surface-variant font-body text-label-sm">종료</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">28명 참여</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-primary text-pretty">가을 성지순례 장소 선정 (완료)</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">최다 득표: 절두산 순교성지</p>
+          </div>
+          <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+        </a>
+      </section>
+
+    </main>
+
+    <!-- Floating Action Button (+ 새 투표) -->
+    <div class="fixed bottom-20 inset-x-0 z-20 max-w-md mx-auto px-gutter-md flex justify-end pointer-events-none">
+      <a href="#new-vote" class="pointer-events-auto inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg shadow-md transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+        <span data-design-text-token="label-lg">새 투표</span>
+      </a>
+    </div>
+
+    <!-- Fixed Bottom Tab Bar (Shell parity with Home.html, active: 투표) -->
+    <nav aria-label="주 메뉴" class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant/50 px-gutter-sm pt-1.5 pb-3">
+      <ul class="grid grid-cols-5 items-center">
+        <li>
+          <a href="#home" class="flex flex-col items-center justify-center gap-1 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">홈</span>
+          </a>
+        </li>
+        <li>
+          <a href="#schedule" class="flex flex-col items-center justify-center gap-1 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">일정</span>
+          </a>
+        </li>
+        <li>
+          <a href="#groups" class="flex flex-col items-center justify-center gap-1 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">groups</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">단체소개</span>
+          </a>
+        </li>
+        <li>
+          <a href="#vote" aria-current="page" class="flex flex-col items-center justify-center gap-1 py-1 text-light-primary">
+            <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">how_to_vote</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">투표</span>
+          </a>
+        </li>
+        <li>
+          <a href="#profile" class="flex flex-col items-center justify-center gap-1 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">내정보</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+  </div>
+
+
+</body></html>
+
+<!-- 단체 상세 — 화곡2동성당 청년연합회 -->
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>단체 상세 — 화곡2동성당 청년연합회</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'amber-gold': '#D99B26',
+        'kakao-yellow': '#FEE500',
+        'kakao-ink': '#191919',
+        'light-primary': '#002046',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B365D',
+        'light-on-primary-container': '#D6E3FF',
+        'light-secondary': '#7F5700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDA',
+        'light-on-secondary-container': '#432C00',
+        'light-tertiary': '#623F0F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDE',
+        'light-on-tertiary-container': '#472A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#DFD9D1',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3EA',
+        'light-surface-container': '#F3EDE4',
+        'light-surface-container-high': '#EDE7DF',
+        'light-surface-container-highest': '#E8E2D9',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E7',
+        'light-inverse-primary': '#AEC7F7',
+        'dark-primary': '#AEC7F7',
+        'dark-on-primary': '#143057',
+        'dark-primary-container': '#1B365D',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#FDBA45',
+        'dark-on-secondary': '#432C00',
+        'dark-secondary-container': '#C08508',
+        'dark-on-secondary-container': '#2C2A26',
+        'dark-tertiary': '#F1BD81',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#4F2F00',
+        'dark-on-tertiary-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D9',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3933',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#221F1A',
+        'dark-surface-container-high': '#2C2A24',
+        'dark-surface-container-highest': '#37342F',
+        'dark-on-surface': '#E8E2D9',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E8E2D9',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#465F88',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif KR"', 'sans-serif'],
+        'headline': ['"Noto Serif KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Noto+Serif+KR:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="relative min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-light-background" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header -->
+    <header class="sticky top-0 z-20 flex items-center justify-between px-gutter-md pt-3.5 pb-2.5 bg-light-background border-b border-light-outline-variant/30">
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="뒤로 가기" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant/50 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+      </button>
+
+      <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="title-md" class="font-body text-title-md text-light-primary">단체 상세</span>
+
+      <div class="w-9 h-9" aria-hidden="true"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-2.5 px-gutter-md pt-3 pb-24">
+
+      <!-- Group Identity Header -->
+      <section aria-labelledby="group-title-heading" class="flex flex-col gap-0.5">
+        <div class="flex items-center">
+          <span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm">청년연합회 소속 단체</span>
+        </div>
+
+        <h1 id="group-title-heading" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-primary">성서모임</h1>
+
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">함께 말씀을 읽고 삶을 나누는 청년 성경 공부 모임</p>
+      </section>
+
+      <!-- Group Activity Photo (16:9) -->
+      <figure class="relative overflow-hidden rounded-xl border border-light-outline-variant/40 bg-light-surface-container-low aspect-video">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBB6pSnGrRxY5m1KXzh7-dYEBYigzznOTPQPnG4Ue8Wux35EQYGtUFae6cQySxc11WzzLBFeHpQylYoVXhSD2_05jIbycGGvOdkPzqx1NSHIOR21VR7k7JuLhpl2MLI79Q8WNxSsUJndYsUUFSaYJtM2UCcSG4Bt-V3OkaVRLyp_Gcu1fxEpge6rV9dMh-3FGYm_IPzY_uLtB5RT5KAyMTt-dz7D0epvka9gboJCYtMk0mfA0BYNLJosdRf" alt="따뜻한 성당 교육관에서 함께 성경을 나누는 성서모임 청년들의 모습" class="w-full h-full object-cover">
+        <figcaption data-design-text-token="label-sm" class="absolute right-2.5 bottom-2.5 inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-primary/85 text-light-on-primary font-body text-label-sm">활동 사진</figcaption>
+      </figure>
+
+      <!-- Meeting Guide Summary Box -->
+      <section aria-labelledby="meeting-guide-heading" class="rounded-lg bg-light-surface-container-low border border-light-outline-variant/50 p-3 flex flex-col gap-2">
+        <h2 id="meeting-guide-heading" data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">모임 안내</h2>
+
+        <div class="flex flex-col gap-1.5">
+          <div class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-amber-gold shrink-0 mt-0.5" aria-hidden="true">calendar_today</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant w-10 shrink-0">일시</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary tabular-nums">매주 주일 미사 후 오후 7:15</span>
+          </div>
+
+          <div aria-hidden="true" class="h-px w-full bg-light-outline-variant/30"></div>
+
+          <div class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-amber-gold shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant w-10 shrink-0">장소</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary">교육관 202호</span>
+          </div>
+
+          <div aria-hidden="true" class="h-px w-full bg-light-outline-variant/30"></div>
+
+          <div class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-amber-gold shrink-0 mt-0.5" aria-hidden="true">group</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant w-10 shrink-0">대상</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary text-pretty">성경 공부를 원하는 화곡2동 청년 누구나</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Key Activities (3 items) -->
+      <section aria-labelledby="activities-heading" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 p-3 flex flex-col gap-2">
+        <h2 id="activities-heading" data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">주요 활동</h2>
+
+        <ul class="flex flex-col gap-1.5">
+          <li class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-amber-gold shrink-0 mt-0.5" aria-hidden="true">auto_stories</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">복음서·사도행전 통독 및 소그룹 묵상 나눔</span>
+          </li>
+          <li class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-amber-gold shrink-0 mt-0.5" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">월 1회 거룩한 독서(렉시오 디비나) 기도 모임</span>
+          </li>
+          <li class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-amber-gold shrink-0 mt-0.5" aria-hidden="true">church</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">절기별 성지순례 및 청년연합회 피정 함께 참여</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Leader Card -->
+      <section aria-label="임원 소개">
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 p-3 flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-secondary-container border border-amber-gold/30 text-light-primary shrink-0" aria-hidden="true">
+              <span class="material-symbols-outlined text-title-lg text-amber-gold">person</span>
+            </span>
+            <div class="flex flex-col gap-0.5 min-w-0">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">임원 소개</span>
+              <p data-design-text-token="title-md" class="font-body text-title-md text-light-primary">회장 박지훈 (요한)</p>
+            </div>
+          </div>
+          <span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-sm shrink-0">성서모임</span>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Fixed Bottom CTA Button -->
+    <footer class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant/50 px-gutter-md pt-3 pb-5">
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-lg bg-light-primary text-light-on-primary font-body text-label-lg shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span data-design-text-token="label-lg">가입 및 문의하기</span>
+      </button>
+    </footer>
+
+  </div>
+
+
+</body></html>
+
+<!-- 투표 상세 — 화곡2동성당 청년연합회 -->
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>투표 상세 — 화곡2동성당 청년연합회</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'amber-gold': '#D99B26',
+        'kakao-yellow': '#FEE500',
+        'kakao-ink': '#191919',
+        'light-primary': '#002046',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B365D',
+        'light-on-primary-container': '#D6E3FF',
+        'light-secondary': '#7F5700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDA',
+        'light-on-secondary-container': '#432C00',
+        'light-tertiary': '#623F0F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDE',
+        'light-on-tertiary-container': '#472A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#DFD9D1',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3EA',
+        'light-surface-container': '#F3EDE4',
+        'light-surface-container-high': '#EDE7DF',
+        'light-surface-container-highest': '#E8E2D9',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E7',
+        'light-inverse-primary': '#AEC7F7',
+        'dark-primary': '#AEC7F7',
+        'dark-on-primary': '#143057',
+        'dark-primary-container': '#1B365D',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#FDBA45',
+        'dark-on-secondary': '#432C00',
+        'dark-secondary-container': '#C08508',
+        'dark-on-secondary-container': '#2C2A26',
+        'dark-tertiary': '#F1BD81',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#4F2F00',
+        'dark-on-tertiary-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D9',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3933',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#221F1A',
+        'dark-surface-container-high': '#2C2A24',
+        'dark-surface-container-highest': '#37342F',
+        'dark-on-surface': '#E8E2D9',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E8E2D9',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#465F88',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif KR"', 'sans-serif'],
+        'headline': ['"Noto Serif KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Noto+Serif+KR:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="relative min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-light-background" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header -->
+    <header class="sticky top-0 z-20 flex items-center justify-between px-gutter-md pt-3.5 pb-2.5 bg-light-background border-b border-light-outline-variant/30">
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="뒤로 가기" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant/50 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+      </button>
+
+      <h1 data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="title-md" class="font-body text-title-md text-light-primary">투표 상세</h1>
+
+      <div class="w-9 h-9" aria-hidden="true"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-gutter-lg px-gutter-md pt-gutter-md pb-28">
+
+      <!-- Poll Header Info -->
+      <section aria-label="투표 개요" class="flex flex-col gap-2">
+        <div>
+          <span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-surface-container-highest text-light-on-surface-variant font-body text-label-sm tabular-nums">종료됨 · 2026.11.25 마감</span>
+        </div>
+
+        <h2 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-primary text-balance break-keep">성탄 행사 회식 메뉴 선정</h2>
+
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">총 31명 참여 · 복수 선택 허용</p>
+      </section>
+
+      <!-- Vote Results Ranking Cards -->
+      <section aria-labelledby="ranking-heading" class="flex flex-col gap-gutter-sm">
+        <h3 id="ranking-heading" data-design-text-token="title-md" class="font-body text-title-md text-light-primary">득표 순위</h3>
+
+        <div class="flex flex-col gap-3">
+          <!-- Rank 1 (Winner) -->
+          <article class="rounded-xl bg-light-surface-container-lowest border border-amber-gold/70 p-gutter-md flex flex-col gap-2.5 shadow-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <span data-design-text-token="label-sm" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm shrink-0">
+                  <span class="material-symbols-outlined text-body-sm text-amber-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">workspace_premium</span>
+                  <span>1위</span>
+                </span>
+                <h4 data-design-text-token="title-md" class="font-body text-title-md text-light-primary">파스타 &amp; 화덕피자</h4>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">최다 득표</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums">18표 / 58%</span>
+            </div>
+
+            <div class="w-full h-2 rounded-full bg-light-surface-container-highest overflow-hidden" role="progressbar" aria-valuenow="58" aria-valuemin="0" aria-valuemax="100" aria-label="1위 파스타 &amp; 화덕피자 득표율 58%">
+              <div class="h-full rounded-full bg-amber-gold" style="width: 58%;"></div>
+            </div>
+          </article>
+
+          <!-- Rank 2 -->
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 p-gutter-md flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <span data-design-text-token="label-sm" class="inline-flex items-center px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-sm shrink-0">2위</span>
+                <h4 data-design-text-token="title-md" class="font-body text-title-md text-light-primary">삼겹살 &amp; 고기집</h4>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">득표 수</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">9표 / 29%</span>
+            </div>
+
+            <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden" role="progressbar" aria-valuenow="29" aria-valuemin="0" aria-valuemax="100" aria-label="2위 삼겹살 &amp; 고기집 득표율 29%">
+              <div class="h-full rounded-full bg-light-primary" style="width: 29%;"></div>
+            </div>
+          </article>
+
+          <!-- Rank 3 -->
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 p-gutter-md flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <span data-design-text-token="label-sm" class="inline-flex items-center px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-sm shrink-0">3위</span>
+                <h4 data-design-text-token="title-md" class="font-body text-title-md text-light-primary">중식 코스</h4>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">득표 수</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">4표 / 13%</span>
+            </div>
+
+            <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden" role="progressbar" aria-valuenow="13" aria-valuemin="0" aria-valuemax="100" aria-label="3위 중식 코스 득표율 13%">
+              <div class="h-full rounded-full bg-light-primary" style="width: 13%;"></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Fixed Bottom Button -->
+    <footer class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant/50 px-gutter-md pt-3 pb-4">
+      <!-- COMPONENT: button-primary -->
+      <a href="#vote" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-lg bg-light-primary text-light-on-primary font-body text-label-lg shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span data-design-text-token="label-lg">투표 목록으로 돌아가기</span>
+      </a>
+    </footer>
+
+  </div>
+
+
+</body></html>
+
+<!-- 내정보 — 화곡2동성당 청년연합회 -->
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>내정보 — 화곡2동성당 청년연합회</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'amber-gold': '#D99B26',
+        'kakao-yellow': '#FEE500',
+        'kakao-ink': '#191919',
+        'light-primary': '#002046',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B365D',
+        'light-on-primary-container': '#D6E3FF',
+        'light-secondary': '#7F5700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDA',
+        'light-on-secondary-container': '#432C00',
+        'light-tertiary': '#623F0F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDE',
+        'light-on-tertiary-container': '#472A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#DFD9D1',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3EA',
+        'light-surface-container': '#F3EDE4',
+        'light-surface-container-high': '#EDE7DF',
+        'light-surface-container-highest': '#E8E2D9',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E7',
+        'light-inverse-primary': '#AEC7F7',
+        'dark-primary': '#AEC7F7',
+        'dark-on-primary': '#143057',
+        'dark-primary-container': '#1B365D',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#FDBA45',
+        'dark-on-secondary': '#432C00',
+        'dark-secondary-container': '#C08508',
+        'dark-on-secondary-container': '#2C2A26',
+        'dark-tertiary': '#F1BD81',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#4F2F00',
+        'dark-on-tertiary-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D9',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3933',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#221F1A',
+        'dark-surface-container-high': '#2C2A24',
+        'dark-surface-container-highest': '#37342F',
+        'dark-on-surface': '#E8E2D9',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E8E2D9',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#465F88',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif KR"', 'sans-serif'],
+        'headline': ['"Noto Serif KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Noto+Serif+KR:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="relative min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-light-background" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top App Header (Shell parity with Home.html) -->
+    <header class="sticky top-0 z-20 flex items-center justify-between px-gutter-md pt-3.5 pb-2.5 bg-light-background border-b border-light-outline-variant/30">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-secondary-container border border-amber-gold/30" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 1.75V14.25" stroke="#D99B26" stroke-width="1.8" stroke-linecap="round"></path>
+            <path d="M3.75 5.75H12.25" stroke="#D99B26" stroke-width="1.8" stroke-linecap="round"></path>
+          </svg>
+        </span>
+        <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="title-md" class="font-body text-title-md text-light-primary tracking-tight">화곡2동 청년연합회</span>
+      </div>
+
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="알림 보기" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant/50 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+        <span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-amber-gold" aria-hidden="true"></span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col justify-between gap-gutter-lg px-gutter-md pt-5 pb-24">
+      <div class="flex flex-col gap-gutter-lg">
+
+      <!-- Profile Card -->
+      <section aria-labelledby="profile-name-heading">
+        <article data-component-id="card-profile" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/40 p-gutter-md flex flex-col gap-gutter-sm shadow-sm">
+          <div class="flex items-center gap-gutter-md">
+            <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-primary text-light-on-primary shrink-0" aria-hidden="true">
+              <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;">person</span>
+            </div>
+            <div class="flex flex-col gap-1 min-w-0">
+              <h1 id="profile-name-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">최명진 · 미카엘</h1>
+              <div>
+                <span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm">임원진 · 전례단</span>
+              </div>
+            </div>
+          </div>
+
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-lg bg-light-surface-container-low text-light-primary border border-light-outline-variant/60 font-body text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">edit</span>
+            <span data-design-text-token="label-md">프로필 수정</span>
+          </button>
+        </article>
+      </section>
+
+      <!-- Participation Summary 3-Column Box -->
+      <section aria-labelledby="participation-heading" class="flex flex-col gap-gutter-xs">
+        <h2 id="participation-heading" data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">내 참여 현황</h2>
+
+        <div class="grid grid-cols-3 items-stretch rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/40 divide-x divide-light-outline-variant/30 py-3">
+          <div class="flex flex-col items-center justify-center gap-0.5 px-gutter-xs text-center">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">참여 투표</span>
+            <span data-design-text-token="title-lg" class="font-body text-title-lg text-light-primary tabular-nums">5회</span>
+          </div>
+          <div class="flex flex-col items-center justify-center gap-0.5 px-gutter-xs text-center">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">신청 행사</span>
+            <span data-design-text-token="title-lg" class="font-body text-title-lg text-light-primary tabular-nums">2건</span>
+          </div>
+          <div class="flex flex-col items-center justify-center gap-0.5 px-gutter-xs text-center">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">작성 글</span>
+            <span data-design-text-token="title-lg" class="font-body text-title-lg text-light-primary tabular-nums">3건</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu List -->
+      <section aria-label="계정 및 안내 메뉴">
+        <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/40 divide-y divide-light-outline-variant/30 overflow-hidden">
+          <a href="#my-events" class="flex items-center justify-between px-gutter-md py-3 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">event_available</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">내가 신청한 행사 내역</span>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </a>
+
+          <a href="#notification-settings" class="flex items-center justify-between px-gutter-md py-3 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">notifications_active</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">알림 설정</span>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </a>
+
+          <a href="#bylaws" class="flex items-center justify-between px-gutter-md py-3 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">description</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">청년연합회 회칙 및 안내</span>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </a>
+
+          <button type="button" class="w-full flex items-center justify-between px-gutter-md py-3 text-left transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-light-error" aria-hidden="true">logout</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-error">로그아웃</span>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </button>
+        </div>
+      </section>
+      </div>
+
+      <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant text-center tabular-nums pt-2">화곡2동성당 청년연합회 앱 v1.0 · 문의: 임원진</p>
+
+    </main>
+
+    <!-- Fixed Bottom Tab Bar (Shell parity with Home.html, active: 내정보) -->
+    <nav aria-label="주 메뉴" class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant/50 px-gutter-sm pt-1.5 pb-3">
+      <ul class="grid grid-cols-5 items-center">
+        <li>
+          <a href="#home" class="flex flex-col items-center justify-center gap-1 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">홈</span>
+          </a>
+        </li>
+        <li>
+          <a href="#schedule" class="flex flex-col items-center justify-center gap-1 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">일정</span>
+          </a>
+        </li>
+        <li>
+          <a href="#groups" class="flex flex-col items-center justify-center gap-1 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">groups</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">단체소개</span>
+          </a>
+        </li>
+        <li>
+          <a href="#vote" class="flex flex-col items-center justify-center gap-1 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">how_to_vote</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">투표</span>
+          </a>
+        </li>
+        <li>
+          <a href="#profile" aria-current="page" class="flex flex-col items-center justify-center gap-1 py-1 text-light-primary">
+            <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">내정보</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+  </div>
+
+
+</body></html>
+
+<!-- 가입 및 문의하기 — 화곡2동성당 청년연합회 -->
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>가입 및 문의하기 — 화곡2동성당 청년연합회</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'amber-gold': '#D99B26',
+        'kakao-yellow': '#FEE500',
+        'kakao-ink': '#191919',
+        'light-primary': '#002046',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B365D',
+        'light-on-primary-container': '#D6E3FF',
+        'light-secondary': '#7F5700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDA',
+        'light-on-secondary-container': '#432C00',
+        'light-tertiary': '#623F0F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDE',
+        'light-on-tertiary-container': '#472A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#DFD9D1',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3EA',
+        'light-surface-container': '#F3EDE4',
+        'light-surface-container-high': '#EDE7DF',
+        'light-surface-container-highest': '#E8E2D9',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E7',
+        'light-inverse-primary': '#AEC7F7',
+        'dark-primary': '#AEC7F7',
+        'dark-on-primary': '#143057',
+        'dark-primary-container': '#1B365D',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#FDBA45',
+        'dark-on-secondary': '#432C00',
+        'dark-secondary-container': '#C08508',
+        'dark-on-secondary-container': '#2C2A26',
+        'dark-tertiary': '#F1BD81',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#4F2F00',
+        'dark-on-tertiary-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D9',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3933',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#221F1A',
+        'dark-surface-container-high': '#2C2A24',
+        'dark-surface-container-highest': '#37342F',
+        'dark-on-surface': '#E8E2D9',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E8E2D9',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#465F88',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif KR"', 'sans-serif'],
+        'headline': ['"Noto Serif KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Noto+Serif+KR:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="relative min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-light-background" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header -->
+    <header class="sticky top-0 z-20 flex items-center justify-between px-gutter-md pt-3.5 pb-2.5 bg-light-background border-b border-light-outline-variant/30">
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="뒤로 가기" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant/50 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+      </button>
+
+      <h1 data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="title-md" class="font-body text-title-md text-light-primary">가입 및 문의하기</h1>
+
+      <div class="w-9 h-9" aria-hidden="true"></div>
+    </header>
+
+    <!-- Main Form Content -->
+    <main class="flex-1 flex flex-col gap-gutter-md px-gutter-md pt-gutter-md pb-28">
+
+      <!-- Selected Group Summary Card -->
+      <section aria-label="선택한 단체 정보">
+        <article class="rounded-lg bg-light-surface-container-low border border-light-outline-variant/50 p-3.5 flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-light-secondary-container border border-amber-gold/30 shrink-0" aria-hidden="true">
+            <span class="material-symbols-outlined text-title-lg text-amber-gold">auto_stories</span>
+          </span>
+          <div class="flex flex-col gap-0.5 min-w-0">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">성서모임</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">매주 주일 미사 후 오후 7:15 · 회장 박지훈(요한)</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Inquiry Form -->
+      <form id="group-inquiry-form" class="flex flex-col gap-3" action="#inquiry-sent" method="post">
+        <!-- Name / Baptismal Name -->
+        <div class="flex flex-col gap-1">
+          <label for="inquiry-name" class="font-body text-label-md text-light-primary">
+            <span data-design-text-token="label-md">이름 / 세례명</span>
+          </label>
+          <input id="inquiry-name" name="name" type="text" placeholder="예: 최명진 (미카엘)" class="w-full px-3.5 py-2.5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none transition-colors duration-state-change ease-state-change">
+        </div>
+
+        <!-- Phone Number -->
+        <div class="flex flex-col gap-1">
+          <label for="inquiry-phone" class="font-body text-label-md text-light-primary">
+            <span data-design-text-token="label-md">연락처</span>
+          </label>
+          <input id="inquiry-phone" name="phone" type="tel" placeholder="예: 010-1234-5678" class="w-full px-3.5 py-2.5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface tabular-nums placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none transition-colors duration-state-change ease-state-change">
+        </div>
+
+        <!-- Inquiry Type Chips (3 options) -->
+        <fieldset class="flex flex-col gap-1.5 pt-0.5">
+          <legend class="font-body text-label-md text-light-primary pb-1">
+            <span data-design-text-token="label-md">문의 유형</span>
+          </legend>
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" data-inquiry-chip aria-pressed="true" class="inline-flex items-center px-3 py-2 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-body text-label-md transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-md">신규 가입 신청</span>
+            </button>
+            <button type="button" data-inquiry-chip aria-pressed="false" class="inline-flex items-center px-3 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-md transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-md">활동 및 일정 문의</span>
+            </button>
+            <button type="button" data-inquiry-chip aria-pressed="false" class="inline-flex items-center px-3 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-md transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-md">체험 방문 신청</span>
+            </button>
+          </div>
+        </fieldset>
+
+        <!-- Message (Optional, 3 rows) -->
+        <div class="flex flex-col gap-1">
+          <label for="inquiry-message" class="font-body text-label-md text-light-primary">
+            <span data-design-text-token="label-md">남기실 말씀 (선택)</span>
+          </label>
+          <textarea id="inquiry-message" name="message" rows="3" placeholder="궁금한 점이나 방문 희망 날짜 등을 자유롭게 적어주세요" class="w-full px-3.5 py-2.5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none transition-colors duration-state-change ease-state-change resize-none"></textarea>
+        </div>
+      </form>
+
+    </main>
+
+    <!-- Fixed Bottom Guide & Submit Button -->
+    <footer class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant/50 px-gutter-md pt-2.5 pb-4 flex flex-col items-center gap-2">
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-center">
+        신청해 주시면 해당 단체 임원이 1~2일 내로 연락드립니다
+      </p>
+
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" form="group-inquiry-form" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-lg bg-light-primary text-light-on-primary font-body text-label-lg shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span data-design-text-token="label-lg">신청 및 문의 보내기</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var chips = document.querySelectorAll('[data-inquiry-chip]');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          chips.forEach(function (other) {
+            other.setAttribute('aria-pressed', 'false');
+            other.classList.remove('border-light-primary', 'bg-light-primary', 'text-light-on-primary');
+            other.classList.add('border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface', 'hover:border-light-primary');
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.classList.remove('border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface', 'hover:border-light-primary');
+          chip.classList.add('border-light-primary', 'bg-light-primary', 'text-light-on-primary');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
+
+<!-- 가입 문의 접수 완료 — 화곡2동성당 청년연합회 -->
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>가입 문의 접수 완료 — 화곡2동성당 청년연합회</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'amber-gold': '#D99B26',
+        'kakao-yellow': '#FEE500',
+        'kakao-ink': '#191919',
+        'light-primary': '#002046',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B365D',
+        'light-on-primary-container': '#D6E3FF',
+        'light-secondary': '#7F5700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDA',
+        'light-on-secondary-container': '#432C00',
+        'light-tertiary': '#623F0F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDE',
+        'light-on-tertiary-container': '#472A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#DFD9D1',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3EA',
+        'light-surface-container': '#F3EDE4',
+        'light-surface-container-high': '#EDE7DF',
+        'light-surface-container-highest': '#E8E2D9',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E7',
+        'light-inverse-primary': '#AEC7F7',
+        'dark-primary': '#AEC7F7',
+        'dark-on-primary': '#143057',
+        'dark-primary-container': '#1B365D',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#FDBA45',
+        'dark-on-secondary': '#432C00',
+        'dark-secondary-container': '#C08508',
+        'dark-on-secondary-container': '#2C2A26',
+        'dark-tertiary': '#F1BD81',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#4F2F00',
+        'dark-on-tertiary-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D9',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3933',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#221F1A',
+        'dark-surface-container-high': '#2C2A24',
+        'dark-surface-container-highest': '#37342F',
+        'dark-on-surface': '#E8E2D9',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E8E2D9',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#465F88',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif KR"', 'sans-serif'],
+        'headline': ['"Noto Serif KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Noto+Serif+KR:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="relative min-h-[884px] w-full max-w-md mx-auto flex flex-col justify-between gap-gutter-lg px-gutter-md pt-12 pb-8 bg-light-background" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Main Confirmation Content -->
+    <main class="flex flex-col gap-gutter-lg">
+      <!-- Confirmation Hero -->
+      <section aria-label="접수 완료 안내" class="flex flex-col items-center text-center gap-gutter-sm pt-4">
+        <span class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-light-secondary-container border border-amber-gold/40" aria-hidden="true">
+          <span class="material-symbols-outlined text-headline-lg text-amber-gold" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+        </span>
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-primary text-balance break-keep">가입 문의가 접수되었습니다</h1>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty max-w-xs">성서모임 임원이 확인 후 연락드릴 예정입니다</p>
+      </section>
+
+      <!-- Inquiry Summary Card & Secondary Action -->
+      <section aria-label="접수 내용 요약" class="flex flex-col gap-gutter-md">
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 p-gutter-md flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">대상 단체</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary">성서모임</span>
+          </div>
+          <div aria-hidden="true" class="h-px w-full bg-light-outline-variant/30"></div>
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">문의 유형</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary">신규 가입 신청</span>
+          </div>
+          <div aria-hidden="true" class="h-px w-full bg-light-outline-variant/30"></div>
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">신청자</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary">최명진 (미카엘)</span>
+          </div>
+          <div aria-hidden="true" class="h-px w-full bg-light-outline-variant/30"></div>
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">연락처</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary tabular-nums">010-1234-5678</span>
+          </div>
+        </article>
+
+        <!-- Secondary Kakao Open Chat Action -->
+        <a href="#kakao-openchat" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-light-primary font-body text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">chat_bubble</span>
+          <span data-design-text-token="label-md">단장 직통 카카오톡 오픈채팅 문의</span>
+        </a>
+      </section>
+    </main>
+
+    <!-- Bottom Primary Action -->
+    <footer class="flex flex-col items-center w-full pt-2">
+      <!-- COMPONENT: button-primary -->
+      <a href="#groups" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-lg bg-light-primary text-light-on-primary font-body text-label-lg shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span data-design-text-token="label-lg">단체소개로 돌아가기</span>
+      </a>
+    </footer>
+
+  </div>
+
+
+</body></html>
+
+<!-- 새 투표 만들기 — 화곡2동성당 청년연합회 -->
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>새 투표 만들기 — 화곡2동성당 청년연합회</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'amber-gold': '#D99B26',
+        'kakao-yellow': '#FEE500',
+        'kakao-ink': '#191919',
+        'light-primary': '#002046',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B365D',
+        'light-on-primary-container': '#D6E3FF',
+        'light-secondary': '#7F5700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDA',
+        'light-on-secondary-container': '#432C00',
+        'light-tertiary': '#623F0F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDE',
+        'light-on-tertiary-container': '#472A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#DFD9D1',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3EA',
+        'light-surface-container': '#F3EDE4',
+        'light-surface-container-high': '#EDE7DF',
+        'light-surface-container-highest': '#E8E2D9',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E7',
+        'light-inverse-primary': '#AEC7F7',
+        'dark-primary': '#AEC7F7',
+        'dark-on-primary': '#143057',
+        'dark-primary-container': '#1B365D',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#FDBA45',
+        'dark-on-secondary': '#432C00',
+        'dark-secondary-container': '#C08508',
+        'dark-on-secondary-container': '#2C2A26',
+        'dark-tertiary': '#F1BD81',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#4F2F00',
+        'dark-on-tertiary-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D9',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3933',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#221F1A',
+        'dark-surface-container-high': '#2C2A24',
+        'dark-surface-container-highest': '#37342F',
+        'dark-on-surface': '#E8E2D9',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E8E2D9',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#465F88',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif KR"', 'sans-serif'],
+        'headline': ['"Noto Serif KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Noto+Serif+KR:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="relative min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-light-background" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Modal Header: Close (X), Title, Submit ('등록') -->
+    <header class="sticky top-0 z-20 flex items-center justify-between px-gutter-md pt-3.5 pb-2.5 bg-light-background border-b border-light-outline-variant/30">
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="닫기" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant/50 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+
+      <h1 data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="title-md" class="font-body text-title-md text-light-primary">새 투표 만들기</h1>
+
+      <button type="submit" form="vote-add-form" class="inline-flex items-center justify-center px-2 py-1 rounded-md text-light-primary font-body text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span data-design-text-token="label-lg">등록</span>
+      </button>
+    </header>
+
+    <!-- Main Form Content -->
+    <main class="flex-1 flex flex-col gap-gutter-md px-gutter-md pt-gutter-md pb-24">
+      <form id="vote-add-form" class="flex flex-col gap-3.5" action="#vote-created" method="post">
+
+        <!-- Poll Title -->
+        <div class="flex flex-col gap-1">
+          <label for="vote-title" class="font-body text-label-md text-light-primary">
+            <span data-design-text-token="label-md">투표 제목</span>
+          </label>
+          <input id="vote-title" name="title" type="text" value="2026 겨울 청년 피정 날짜 투표" placeholder="투표 제목을 입력해 주세요" class="w-full px-3.5 py-2.5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none transition-colors duration-state-change ease-state-change">
+        </div>
+
+        <!-- Poll Options (3 inputs + '+ 선택지 추가') -->
+        <fieldset class="flex flex-col gap-1.5">
+          <legend class="font-body text-label-md text-light-primary pb-1">
+            <span data-design-text-token="label-md">선택지 목록</span>
+          </legend>
+          <div id="vote-options-list" class="flex flex-col gap-2">
+            <input type="text" name="option[]" aria-label="선택지 1" value="1월 16일(토) ~ 17일(일)" placeholder="선택지 1" class="w-full px-3.5 py-2 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface tabular-nums placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none transition-colors duration-state-change ease-state-change">
+            <input type="text" name="option[]" aria-label="선택지 2" value="1월 23일(토) ~ 24일(일)" placeholder="선택지 2" class="w-full px-3.5 py-2 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface tabular-nums placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none transition-colors duration-state-change ease-state-change">
+            <input type="text" name="option[]" aria-label="선택지 3" value="1월 30일(토) ~ 31일(일)" placeholder="선택지 3" class="w-full px-3.5 py-2 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface tabular-nums placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none transition-colors duration-state-change ease-state-change">
+          </div>
+          <button id="add-option-btn" type="button" class="w-full mt-0.5 py-2 rounded-lg border border-dashed border-light-outline-variant bg-light-surface-container-low text-light-primary font-body text-label-md inline-flex items-center justify-center gap-1 hover:bg-light-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-md text-amber-gold" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md">선택지 추가</span>
+          </button>
+        </fieldset>
+
+        <!-- Deadline Field -->
+        <div class="flex flex-col gap-1">
+          <span class="font-body text-label-md text-light-primary" data-design-text-token="label-md">마감일시</span>
+          <button type="button" class="w-full px-3.5 py-2.5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-sm text-left hover:border-light-primary transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="inline-flex items-center gap-gutter-sm min-w-0">
+              <span class="material-symbols-outlined text-title-md text-amber-gold shrink-0" aria-hidden="true">schedule</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums">2026.12.06 (일) 오후 11:59</span>
+            </span>
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+        </div>
+
+        <!-- Target Audience Chips -->
+        <fieldset class="flex flex-col gap-1.5">
+          <legend class="font-body text-label-md text-light-primary pb-1">
+            <span data-design-text-token="label-md">대상 선택</span>
+          </legend>
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" data-target-chip aria-pressed="true" class="inline-flex items-center px-3 py-1.5 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-body text-label-md transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-md">전체 청년회</span>
+            </button>
+            <button type="button" data-target-chip aria-pressed="false" class="inline-flex items-center px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-md transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-md">임원진</span>
+            </button>
+            <button type="button" data-target-chip aria-pressed="false" class="inline-flex items-center px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-md transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-md">전례단</span>
+            </button>
+            <button type="button" data-target-chip aria-pressed="false" class="inline-flex items-center px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-md transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-md">성가대</span>
+            </button>
+          </div>
+        </fieldset>
+
+        <!-- Toggle Switches Card -->
+        <section aria-label="투표 설정" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/60 px-3.5 py-1 flex flex-col">
+          <!-- Multiple Choice Toggle -->
+          <div class="flex items-center justify-between py-2.5">
+            <span id="label-multi-choice" data-design-text-token="body-md" class="font-body text-body-md text-light-primary">복수 선택 허용</span>
+            <button type="button" role="switch" aria-checked="false" aria-labelledby="label-multi-choice" data-toggle-switch class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-light-outline-variant transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-light-surface-container-lowest shadow transition-transform duration-state-change ease-state-change translate-x-0"></span>
+            </button>
+          </div>
+
+          <div aria-hidden="true" class="h-px w-full bg-light-outline-variant/30"></div>
+
+          <!-- Anonymous Vote Toggle -->
+          <div class="flex items-center justify-between py-2.5">
+            <span id="label-anonymous" data-design-text-token="body-md" class="font-body text-body-md text-light-primary">익명 투표</span>
+            <button type="button" role="switch" aria-checked="true" aria-labelledby="label-anonymous" data-toggle-switch class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-light-primary transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-light-surface-container-lowest shadow transition-transform duration-state-change ease-state-change translate-x-5"></span>
+            </button>
+          </div>
+        </section>
+
+      </form>
+    </main>
+
+    <!-- Fixed Bottom CTA Button -->
+    <footer class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant/50 px-gutter-md pt-3 pb-5">
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" form="vote-add-form" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-lg bg-light-primary text-light-on-primary font-body text-label-lg shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span data-design-text-token="label-lg">투표 등록하기</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      // Target audience chips
+      var chips = document.querySelectorAll('[data-target-chip]');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          chips.forEach(function (other) {
+            other.setAttribute('aria-pressed', 'false');
+            other.classList.remove('border-light-primary', 'bg-light-primary', 'text-light-on-primary');
+            other.classList.add('border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface', 'hover:border-light-primary');
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.classList.remove('border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface', 'hover:border-light-primary');
+          chip.classList.add('border-light-primary', 'bg-light-primary', 'text-light-on-primary');
+        });
+      });
+
+      // Toggle switches
+      var switches = document.querySelectorAll('[data-toggle-switch]');
+      switches.forEach(function (sw) {
+        sw.addEventListener('click', function () {
+          var isOn = sw.getAttribute('aria-checked') === 'true';
+          var thumb = sw.querySelector('span');
+          sw.setAttribute('aria-checked', String(!isOn));
+          if (!isOn) {
+            sw.classList.remove('bg-light-outline-variant');
+            sw.classList.add('bg-light-primary');
+            if (thumb) {
+              thumb.classList.remove('translate-x-0');
+              thumb.classList.add('translate-x-5');
+            }
+          } else {
+            sw.classList.remove('bg-light-primary');
+            sw.classList.add('bg-light-outline-variant');
+            if (thumb) {
+              thumb.classList.remove('translate-x-5');
+              thumb.classList.add('translate-x-0');
+            }
+          }
+        });
+      });
+
+      // Add option button
+      var addOptionBtn = document.getElementById('add-option-btn');
+      var optionsList = document.getElementById('vote-options-list');
+      if (addOptionBtn && optionsList) {
+        addOptionBtn.addEventListener('click', function () {
+          var count = optionsList.querySelectorAll('input').length + 1;
+          var input = document.createElement('input');
+          input.type = 'text';
+          input.name = 'option[]';
+          input.setAttribute('aria-label', '선택지 ' + count);
+          input.placeholder = '선택지 ' + count;
+          input.className = 'w-full px-3.5 py-2 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface tabular-nums placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none transition-colors duration-state-change ease-state-change';
+          optionsList.appendChild(input);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
+
+<!-- 회칙 및 안내 — 화곡2동성당 청년연합회 -->
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>회칙 및 안내 — 화곡2동성당 청년연합회</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'amber-gold': '#D99B26',
+        'kakao-yellow': '#FEE500',
+        'kakao-ink': '#191919',
+        'light-primary': '#002046',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B365D',
+        'light-on-primary-container': '#D6E3FF',
+        'light-secondary': '#7F5700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDA',
+        'light-on-secondary-container': '#432C00',
+        'light-tertiary': '#623F0F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDE',
+        'light-on-tertiary-container': '#472A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#DFD9D1',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3EA',
+        'light-surface-container': '#F3EDE4',
+        'light-surface-container-high': '#EDE7DF',
+        'light-surface-container-highest': '#E8E2D9',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E7',
+        'light-inverse-primary': '#AEC7F7',
+        'dark-primary': '#AEC7F7',
+        'dark-on-primary': '#143057',
+        'dark-primary-container': '#1B365D',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#FDBA45',
+        'dark-on-secondary': '#432C00',
+        'dark-secondary-container': '#C08508',
+        'dark-on-secondary-container': '#2C2A26',
+        'dark-tertiary': '#F1BD81',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#4F2F00',
+        'dark-on-tertiary-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D9',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3933',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#221F1A',
+        'dark-surface-container-high': '#2C2A24',
+        'dark-surface-container-highest': '#37342F',
+        'dark-on-surface': '#E8E2D9',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E8E2D9',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#465F88',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif KR"', 'sans-serif'],
+        'headline': ['"Noto Serif KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Noto+Serif+KR:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="relative min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-light-background" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header -->
+    <header class="sticky top-0 z-20 flex items-center justify-between px-gutter-md pt-3.5 pb-2.5 bg-light-background border-b border-light-outline-variant/30">
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="뒤로 가기" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant/50 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+      </button>
+
+      <h1 data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="title-md" class="font-body text-title-md text-light-primary">회칙 및 안내</h1>
+
+      <div class="w-9 h-9" aria-hidden="true"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-gutter-lg px-gutter-md pt-gutter-md pb-28">
+
+      <!-- Title & Revision Badge -->
+      <section aria-label="회칙 개요" class="flex flex-col gap-2">
+        <div>
+          <span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm tabular-nums">2026년 개정 기준</span>
+        </div>
+
+        <h2 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-primary text-balance break-keep">화곡2동성당 청년연합회 운영 안내</h2>
+
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">청년 공동체의 신앙 생활과 원활한 자치 활동을 위한 기본 운영 기준입니다.</p>
+      </section>
+
+      <!-- Bylaws Accordion Cards (3 Chapters) -->
+      <section aria-label="회칙 조항" class="flex flex-col gap-3">
+
+        <!-- Chapter 1 (Expanded by default) -->
+        <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 overflow-hidden shadow-sm">
+          <button type="button" data-accordion-btn aria-expanded="true" aria-controls="chapter-1-body" class="w-full px-gutter-md py-3.5 flex items-center justify-between gap-gutter-sm text-left transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-secondary-container text-amber-gold shrink-0" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-md">menu_book</span>
+              </span>
+              <span data-design-text-token="title-md" class="font-body text-title-md text-light-primary">제1장 목적 및 회원 자격</span>
+            </div>
+            <span data-accordion-icon class="material-symbols-outlined text-title-lg text-light-on-surface-variant shrink-0 rotate-180 transition-transform duration-state-change ease-state-change" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div id="chapter-1-body" class="px-gutter-md pb-gutter-md pt-1 border-t border-light-outline-variant/30 flex flex-col gap-2">
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">
+              본 회는 천주교 서울대교구 화곡2동성당 청년들이 복음 정신을 바탕으로 신앙을 성숙시키고, 본당 전례와 지역 봉사에 함께 참여함을 목적으로 합니다.
+            </p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+              회원은 본당 관할 구역 내 거주하거나 활동하는 만 19세 이상 39세 이하의 미혼 가톨릭 신자 및 예비신자로 합니다.
+            </p>
+          </div>
+        </article>
+
+        <!-- Chapter 2 -->
+        <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 overflow-hidden">
+          <button type="button" data-accordion-btn aria-expanded="false" aria-controls="chapter-2-body" class="w-full px-gutter-md py-3.5 flex items-center justify-between gap-gutter-sm text-left transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-surface-container text-light-primary shrink-0" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-md">groups</span>
+              </span>
+              <span data-design-text-token="title-md" class="font-body text-title-md text-light-primary">제2장 소속 6개 단체 운영 안내</span>
+            </div>
+            <span data-accordion-icon class="material-symbols-outlined text-title-lg text-light-on-surface-variant shrink-0 transition-transform duration-state-change ease-state-change" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div id="chapter-2-body" class="hidden px-gutter-md pb-gutter-md pt-1 border-t border-light-outline-variant/30 flex flex-col gap-2">
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">
+              청년연합회는 임원진, 전례단, 성가대, 성서모임, 갓앤미, 교사회 6개 분과 단체로 구성되며, 각 단체는 주일 청년미사 및 본당 사목 일정에 맞추어 자율적으로 모임을 운영합니다.
+            </p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+              모든 청년 회원은 한 개 이상의 소속 단체에 참여하거나 연합회 전체 행사에 자유롭게 함께할 수 있습니다.
+            </p>
+          </div>
+        </article>
+
+        <!-- Chapter 3 -->
+        <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 overflow-hidden">
+          <button type="button" data-accordion-btn aria-expanded="false" aria-controls="chapter-3-body" class="w-full px-gutter-md py-3.5 flex items-center justify-between gap-gutter-sm text-left transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-surface-container text-light-primary shrink-0" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-md">account_balance_wallet</span>
+              </span>
+              <span data-design-text-token="title-md" class="font-body text-title-md text-light-primary">제3장 정기 월례회의 및 회비 안내</span>
+            </div>
+            <span data-accordion-icon class="material-symbols-outlined text-title-lg text-light-on-surface-variant shrink-0 transition-transform duration-state-change ease-state-change" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div id="chapter-3-body" class="hidden px-gutter-md pb-gutter-md pt-1 border-t border-light-outline-variant/30 flex flex-col gap-2">
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">
+              정기 월례회의는 매월 첫째 주 주일 오후 6시 청년미사 후 교육관에서 각 단체 단장·임원진과 함께 진행하며, 주요 행사와 예산을 공유합니다.
+            </p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+              회비 및 피정·행사 지원금은 본당 청년 사목 지원과 투명한 회계 보고를 통해 운영됩니다.
+            </p>
+          </div>
+        </article>
+
+      </section>
+
+    </main>
+
+    <!-- Fixed Bottom Secondary Action Button -->
+    <footer class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant/50 px-gutter-md pt-3 pb-4">
+      <a href="#contact-executives" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-light-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-title-md text-amber-gold" aria-hidden="true">chat_bubble</span>
+        <span data-design-text-token="label-lg">임원진에게 문의하기</span>
+      </a>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var btns = document.querySelectorAll('[data-accordion-btn]');
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var targetId = btn.getAttribute('aria-controls');
+          var body = targetId ? document.getElementById(targetId) : null;
+          var icon = btn.querySelector('[data-accordion-icon]');
+          var isExpanded = btn.getAttribute('aria-expanded') === 'true';
+
+          btn.setAttribute('aria-expanded', String(!isExpanded));
+          if (body) {
+            body.classList.toggle('hidden', isExpanded);
+          }
+          if (icon) {
+            icon.classList.toggle('rotate-180', !isExpanded);
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

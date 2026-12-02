@@ -1,0 +1,6 @@
+{
+  "name": "화곡2동성당 청년연합회",
+  "description": "화곡2동성당 청년연합회 공지사항, 미사·행사 일정, 피정 신청, 청년회 투표를 한곳에서 확인하는 커뮤니티 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

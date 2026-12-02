@@ -1,0 +1,225 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>온보딩 — 화곡2동성당 청년연합회</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ab5d7cc324061ccd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'amber-gold': '#D99B26',
+        'kakao-yellow': '#FEE500',
+        'kakao-ink': '#191919',
+        'light-primary': '#002046',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B365D',
+        'light-on-primary-container': '#D6E3FF',
+        'light-secondary': '#7F5700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDA',
+        'light-on-secondary-container': '#432C00',
+        'light-tertiary': '#623F0F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDE',
+        'light-on-tertiary-container': '#472A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#DFD9D1',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3EA',
+        'light-surface-container': '#F3EDE4',
+        'light-surface-container-high': '#EDE7DF',
+        'light-surface-container-highest': '#E8E2D9',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E7',
+        'light-inverse-primary': '#AEC7F7',
+        'dark-primary': '#AEC7F7',
+        'dark-on-primary': '#143057',
+        'dark-primary-container': '#1B365D',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#FDBA45',
+        'dark-on-secondary': '#432C00',
+        'dark-secondary-container': '#C08508',
+        'dark-on-secondary-container': '#2C2A26',
+        'dark-tertiary': '#F1BD81',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#4F2F00',
+        'dark-on-tertiary-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D9',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3933',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#221F1A',
+        'dark-surface-container-high': '#2C2A24',
+        'dark-surface-container-highest': '#37342F',
+        'dark-on-surface': '#E8E2D9',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E8E2D9',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#465F88',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif KR"', 'sans-serif'],
+        'headline': ['"Noto Serif KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Noto+Serif+KR:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="relative min-h-screen w-full max-w-md mx-auto flex flex-col justify-center gap-section px-page-margin pt-10 pb-16 bg-light-background overflow-hidden">
+
+    <!-- Subtle warm sanctuary arch motif in background -->
+    <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 top-12 flex justify-center opacity-50">
+      <svg width="340" height="440" viewBox="0 0 340 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M40 440V170C40 98.203 98.203 40 170 40C241.797 40 300 98.203 300 170V440" stroke="#D99B26" stroke-opacity="0.18" stroke-width="1"></path>
+        <path d="M64 440V174C64 115.458 111.458 68 170 68C228.542 68 276 115.458 276 174V440" stroke="#002046" stroke-opacity="0.06" stroke-width="1"></path>
+      </svg>
+    </div>
+
+    <!-- Top: Small Cross Symbol & Parish Youth Title -->
+    <header class="relative z-10 flex items-center justify-center gap-gutter-sm">
+      <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-secondary-container border border-amber-gold/30" aria-hidden="true">
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 1.75V14.25" stroke="#D99B26" stroke-width="1.8" stroke-linecap="round"></path>
+          <path d="M3.75 5.75H12.25" stroke="#D99B26" stroke-width="1.8" stroke-linecap="round"></path>
+        </svg>
+      </span>
+      <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-md" class="font-body text-label-md text-light-primary tracking-tight">화곡2동성당 청년연합회</span>
+    </header>
+
+    <!-- Center: Main Headline, Subcopy, Keyword Tags & Page Indicator -->
+    <main class="relative z-10 flex flex-col items-center text-center gap-gutter-md py-gutter-sm">
+      <!-- Warm Amber Gold Focal Emblem -->
+      <div aria-hidden="true" class="flex items-center justify-center w-14 h-14 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/50 shadow-sm">
+        <svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M14 3.5V24.5" stroke="#002046" stroke-width="2" stroke-linecap="round"></path>
+          <path d="M7.5 10.5H20.5" stroke="#002046" stroke-width="2" stroke-linecap="round"></path>
+          <circle cx="14" cy="10.5" r="2.25" fill="#D99B26"></circle>
+        </svg>
+      </div>
+
+      <div class="flex flex-col items-center gap-gutter-md">
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-light-primary text-balance">함께 걷는 신앙,<br>이어지는 우리</h1>
+
+        <div aria-hidden="true" class="w-8 h-0.5 rounded-full bg-amber-gold/70"></div>
+
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-xs">공지부터 미사·행사 일정, 청년회 투표까지<br>한곳에서 확인하세요</p>
+      </div>
+
+      <!-- Concise Keyword Tags -->
+      <div class="flex flex-wrap items-center justify-center gap-gutter-sm pt-gutter-xs">
+        <span data-design-text-token="label-sm" class="inline-flex items-center px-3 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/60 text-light-primary font-body text-label-sm shadow-sm">공지사항</span>
+        <span data-design-text-token="label-sm" class="inline-flex items-center px-3 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/60 text-light-primary font-body text-label-sm shadow-sm">미사·행사 일정</span>
+        <span data-design-text-token="label-sm" class="inline-flex items-center px-3 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/60 text-light-primary font-body text-label-sm shadow-sm">청년회 투표</span>
+      </div>
+
+      <!-- 3-Dot Page Indicator -->
+      <div aria-hidden="true" class="flex items-center justify-center gap-1.5 pt-gutter-xs">
+        <span class="w-5 h-1.5 rounded-full bg-amber-gold"></span>
+        <span class="w-1.5 h-1.5 rounded-full bg-light-outline-variant"></span>
+        <span class="w-1.5 h-1.5 rounded-full bg-light-outline-variant"></span>
+      </div>
+    </main>
+
+    <!-- Bottom: Kakao Primary Button & Browse Text Link -->
+    <footer class="relative z-10 flex flex-col items-center gap-gutter-sm w-full">
+      <!-- COMPONENT: button-primary-kakao -->
+      <button data-component-id="button-primary-kakao" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-lg bg-kakao-yellow text-kakao-ink font-body text-label-lg shadow-sm transition-opacity duration-state-change ease-state-change hover:opacity-90 active:opacity-80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 3.75C6.89137 3.75 2.75 7.01832 2.75 11.05C2.75 13.6606 4.48715 15.9511 7.09749 17.2435L6.03846 21.127C5.94647 21.4642 6.32929 21.7347 6.62519 21.5382L11.2581 18.4622C11.5016 18.4871 11.7491 18.5 12 18.5C17.1086 18.5 21.25 15.2317 21.25 11.2C21.25 7.16832 17.1086 3.75 12 3.75Z" fill="#191919"></path>
+        </svg>
+        <span data-design-text-token="label-lg">카카오로 시작하기</span>
+      </button>
+
+      <!-- COMPONENT: button-tertiary -->
+      <a href="#browse" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center px-gutter-md py-2 rounded-md text-light-on-surface-variant font-body text-label-md transition-colors duration-state-change ease-state-change hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span data-design-text-token="label-md" class="underline underline-offset-4 decoration-light-outline-variant">둘러보기</span>
+      </a>
+    </footer>
+
+  </div>
+
+
+</body></html>
